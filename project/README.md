@@ -6,6 +6,7 @@ A full-stack user registration app built with React, Express, and MongoDB.
 
 ```
 project/
+
 ├── client/          # React frontend (Vite)
 │   └── src/
 │       ├── pages/
